@@ -1,4 +1,4 @@
-<h1 id="top">Asyq – Environment Variable Documentation Generator</h1>
+<h1 id="top">Asyq CLI — Environment Variable Scanner & .env Generator with AI</h1>
 
 <p>
 Asyq is a production-ready CLI tool that scans real project source code to detect environment
